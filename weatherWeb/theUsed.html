@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="test.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+</head>
+
+<body>
+    <!-- NAV BAR -->
+
+    <section id="main">
+        <section class="navBar">
+            <nav>
+                <div class="leftNav">
+                    <div class="icon i1"><i class="fa-solid fa-bars"></i></div>
+                    <div class="icon i2"><i class="fa-solid fa-bell"></i></div>
+
+                </div>
+
+
+
+                <div class="centerNav">
+                    <div class="icon i3">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span id="currentLocation">Location</span>
+                    </div>
+
+                    <div class="icon i4">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                        <input id="searchCity" type="text" placeholder="Search City">
+                    </div>
+                </div>
+                <div class="midNav">
+
+                    <div class="icon i7">
+                        <button class="premium"><span><i class="fa-solid fa-crown"></i><span>Go
+                                </span></span><span>Premium</span></button>
+                    </div>
+                </div>
+                <div class="rightNav">
+                    <div class="icon i5">
+                        <button class="toggle"><i class="fa-solid fa-moon"></i></button>
+                    </div>
+                    <div class="icon i6">
+                        <img src="profile.jpg" alt="">
+                    </div>
+                </div>
+
+            </nav>
+        </section>
+        <section class="sideBar ">
+
+            <div class="logo">
+                <h2><span>Moody</span><span> Weather</span></h2>
+            </div>
+
+            <hr>
+            <div class="profile">
+                <img src="profile.jpg" alt="pfp img">
+                <div class="pfpText">
+                    <h3>Hello👋🏻,</h3>
+                    <h4>Rahul Kumar</h4>
+                </div>
+
+            </div>
+            <hr>
+            <div class="navigation">
+                <h2>Navigation</h2>
+                <ul>
+                    <li><a href=""><i class="fa-solid fa-house"></i>Home</a></li>
+                    <li><a href=""><i class="fa-solid fa-bell"></i>Notifications</a></li>
+                    <li><a href=""><i class="fa-solid fa-star"></i>Favourite Cities</a></li>
+                    <li><a href=""><i class="fa-solid fa-map-pin"></i>Saved Cities</a></li>
+                    <li><a href=""><i class="fa-solid fa-location-dot"></i> <span
+                                id="sideCurrentLocation">Location</span></a></li>
+
+                </ul>
+            </div>
+
+            <hr>
+            <div class="parentPreferences">
+                <h2>Preferences</h2>
+                <div class="preferences">
+
+                    <button class="theme">THEME</button>
+                    <button class="units">Units</button>
+                    <a href="">Language</a>
+                </div>
+            </div>
+
+
+            <hr>
+            <div class="lastSection">
+                <div class="premiumBox">
+                    <h3 class="premSide"><a href=""><i class="fa-solid fa-web-awesome"></i>Premium</a></h3>
+                </div>
+
+                <h4><a href="">Help and Support</a></h4>
+                <h4><a href="">About</a></h4>
+                <h4><i class="fa-solid fa-right-from-bracket"></i>Logout</h4>
+            </div>
+
+        </section>
+        <div class="midPart">
+            <section class="midleftPart">
+                <div class="subNav">
+                    <div class="list">
+                        <ul>
+                            <li><a href="" class="days active">Today</a></li>
+                            <li><a href="" class="days">Tomorrow</a></li>
+                            <li><a href="" class="days">Next 5 days</a></li>
+                        </ul>
+                    </div>
+                    <div class="btnLower">
+                        <div class="btnUpper"></div>
+                        <button class="tab">Forcast</button>
+                        <button class="tab">Air Quality</button>
+                    </div>
+                </div>
+                <div class="nautForcast">
+                    <div class="days5Forcast">
+                        <div class="monday">
+                            <div class="topMonday">
+                                <p>Monday</p>
+                                <h3>11:43PM</h3>
+                            </div>
+                            <div class="lowerMonday">
+                                <div class="leftMonday">
+                                    <h1>16</h1>
+                                    <p>wind:<span class="valuesMonday">:value</span></p>
+                                    <p>pressure:<span class="valuesMonday">:value</span></p>
+                                    <p>Humidity:<span class="valuesMonday">:value</span></p>
+                                </div>
+                                <div class="rightMonday">
+                                    <img class="rightMondayImg" src="" alt="">
+                                    <div class="mondaySunInfo">
+                                        <p>Sunrise:<span>value</span></p>
+                                        <p>Sunset:<span>value</span></p>
+                                    </div>
+
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="weekDays">
+                            <p>Tue</p>
+                            <hr>
+                            <img src="" alt="">
+                            <h2>10</h2>
+                        </div>
+                        <div class="weekDays">
+
+                            <p>Tue</p>
+                            <hr>
+                            <img src="" alt="">
+                            <h2>10</h2>
+                        </div>
+                        <div class="weekDays">
+
+                            <p>Tue</p>
+                            <hr>
+                            <img src="" alt="">
+                            <h2>10</h2>
+                        </div>
+                        <div class="weekDays">
+
+                            <p>Tue</p>
+                            <hr>
+                            <img src="" alt="">
+                            <h2>10</h2>
+                        </div>
+
+                    </div>
+                    <div class="messages">
+                        <div class="alert t1">
+                            <p>this is first naughtification</p>
+
+                        </div>
+                        <div class="alert t2">
+                            <p>this is second Naughtification</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="belowMidRightPart">
+                    <div class="containMap">
+                        <div class="realMap">
+                            <div class="mapTitle">
+                                <h5>Regional Rain Map</h5>
+                            </div>
+                            <div id="map"></div>
+
+                        </div>
+                        <div class="containBoxes">
+                            <div class="favouriteCities y1">
+                                <div class="favouriteCities">
+                                    <h2>Favourite Cities<i class="fa-solid fa-map-pin"></i></h2>
+                                </div>
+
+                            </div>
+                            <div class="dataBoxes y1">
+                                <div class="dBLeft">
+                                    <h1>Mumbai</h1>
+                                    <h3>45c</h3>
+                                </div>
+                                <div class="dBRight">
+                                    <img src="" alt="">
+                                </div>
+                            </div>
+                            <div class="dataBoxes y2">
+                                <div class="dBLeft">
+                                    <h1>Mumbai</h1>
+                                    <H3>45c</H3>
+                                </div>
+                                <div class="dBRight">
+                                    <img src="" alt="">
+                                </div>
+                            </div>
+                            <div class="dataBoxes y3">
+                                <div class="dBLeft">
+                                    <h1>Mumbai</h1>
+                                    <H3>45c</H3>
+                                </div>
+                                <div class="dBRight">
+                                    <img src="" alt="">
+                                </div>
+                            </div>
+                            <div class="dataBoxes y4">
+                                <div class="dBLeft">
+                                    <h1>Mumbai</h1>
+                                    <H3>45c</H3>
+                                </div>
+                                <div class="dBRight">
+                                    <img src="" alt="">
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+            </section>
+            <section class="midrightPart">
+                <div class="graphBox">
+                    <div class="heading">
+                        <h3>Chances Of Rain</h3>
+                    </div>
+                    <div class="graphArea">
+                        <div class="leftLables">
+                            <ul>
+                                <li>Rainy</li>
+                                <li>Sunny</li>
+                                <li>Heavy</li>
+                            </ul>
+                        </div>
+                        <div class="rightBars">
+
+                            <div class="bars">
+                                <div class="barContainer">
+                                    <div class="actualBars"></div>
+                                </div>
+                                <p class="time">8AM</p>
+
+
+                            </div>
+                            <div class="bars">
+                                <div class="barContainer">
+                                    <div class="actualBars"></div>
+                                </div>
+                                <p class="time">10AM</p>
+
+
+                            </div>
+                            <div class="bars">
+                                <div class="barContainer">
+                                    <div class="actualBars"></div>
+                                </div>
+                                <p class="time">12pM</p>
+
+
+                            </div>
+                            <div class="bars">
+                                <div class="barContainer">
+                                    <div class="actualBars"></div>
+                                </div>
+                                <p class="time">2pM</p>
+
+
+                            </div>
+                            <div class="bars">
+                                <div class="barContainer">
+                                    <div class="actualBars"></div>
+                                </div>
+                                <p class="time">4pM</p>
+
+
+                            </div>
+                            <div class="bars">
+                                <div class="barContainer">
+                                    <div class="actualBars"></div>
+                                </div>
+                                <p class="time">6pM</p>
+
+
+                            </div>
+                            <div class="bars">
+                                <div class="barContainer">
+                                    <div class="actualBars"></div>
+                                </div>
+                                <p class="time">8pM</p>
+
+
+                            </div>
+
+                        </div>
+                    </div>
+
+                </div>
+                <div class="belowMidLeftPart">
+                    <div class="header">
+                        <div class="headerRight">
+                            <h3>Temp Trends</h3>
+                        </div>
+                        <div class="headerLeft">
+                            <p><i class="fa-solid fa-circle"></i>High</p>
+                            <p><i class="fa-solid fa-circle"></i>Low</p>
+                        </div>
+                    </div>
+                    <div class="itsTemp">
+
+                        <svg viewBox="0 0 500 200">
+                            <defs>
+                                <linearGradient id="tempGradient" x1="0" y1="0" x2="0" y2="1">
+                                    <stop offset="0%" stop-color="#7aa2ff" stop-opacity="0.5" />
+                                    <stop offset="100%" stop-color="#7aa2ff" stop-opacity="0" />
+                                    <!-- STOP opacity ka mtlb color top pe blue se strt hoga with 0.5 opacity then second jo 100 hai mtlb bottom tk jaayga and wha blue ki opacity zero ho jayeg -->
+                                </linearGradient>
+                       
+
+                        </svg>
+                    </div>
+                    <div class="footer">
+                        <p class="tempFooter">Mon</p>
+                        <p class="tempFooter">Mon</p>
+                        <p class="tempFooter">Mon</p>
+                        <p class="tempFooter">Mon</p>
+                        <p class="tempFooter">Mon</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <div class="formPop">
+            <h1>Favourite City</h1>
+            <form action="">
+                <div class="inputCity">
+                    <input type="text" placeholder="search city........">
+                </div>
+                <div class="enterValues">
+                    <button type="button" class="correctBtn">✅</button>
+                    <button type="button" class="wrongBtn">❌</button>
+                </div>
+            </form>
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </section>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
